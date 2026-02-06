@@ -1,7 +1,6 @@
-package com.engineeringdigest.collectionframework.stream;
+package com.engineeringdigest.collectionframework.functionalprogramming.stream;
 
 import java.util.*;
-import java.util.stream.Collector;
 import java.util.stream.Collectors;
 
 public class CollectorsDemo {
@@ -89,11 +88,11 @@ public class CollectorsDemo {
 
         // Example 5: Creating a Map from Stream Elements
         List<String> fruits = Arrays.asList("Apple", "Banana", "Cherry");
-        System.out.println(fruits.stream().collect(Collectors.toMap(x -> x.toUpperCase(), x -> x.length())));
+        System.out.println(fruits.stream().collect(Collectors.toMap(String::toUpperCase, String::length)));
 
-        // Example 6:
+        // Example 6: count occurance using toMap where merge function is there
         List<String> words2 = Arrays.asList("apple", "banana", "apple", "orange", "banana", "apple");
-        System.out.println(words2.stream().collect(Collectors.toMap(k -> k, v -> 1, (x, y) -> x + y)));;
+        System.out.println(words2.stream().collect(Collectors.toMap(k -> k, v -> 1, Integer::sum)));;
 
     }
 }

@@ -1,4 +1,4 @@
-package com.engineeringdigest.collectionframework.stream;
+package com.engineeringdigest.collectionframework.functionalprogramming.stream;
 
 import java.util.Arrays;
 import java.util.Random;
